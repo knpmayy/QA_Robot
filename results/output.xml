@@ -1,0 +1,2344 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.14.2 on win32)" generated="2026-02-20T15:21:27.141577" rpa="false" schemaversion="5">
+<suite id="s1" name="Robot" source="C:\Users\knpmayy\Documents\robot">
+<suite id="s1-s1" name="Test" source="C:\Users\knpmayy\Documents\robot\test.robot">
+<test id="s1-s1-t1" name="Verify registration form with all input field" line="8">
+<kw name="Open Browser CU Hotel" owner="keyword">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:21:27.593581" level="INFO">Opening browser 'chrome' to base url 'https://panaryco.wixsite.com/myhotel?utm_source=chatgpt.com'.</msg>
+<arg>${WEB_URL}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-20T15:21:27.593052" elapsed="1.718348"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-02-20T15:21:29.311903" elapsed="0.043275"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-02-20T15:21:34.357235" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-02-20T15:21:29.355668" elapsed="5.002372"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>//*[@class='LWbAav Kv1aVt']</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-20T15:21:34.358671" elapsed="0.290824"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>//*[@class='JVi7i2 comp-lt33fcq1 wixui-form']</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-20T15:21:34.650126" elapsed="0.311256"/>
+</kw>
+<status status="PASS" start="2026-02-20T15:21:27.591731" elapsed="7.370055"/>
+</kw>
+<kw name="Input Firstname" owner="keyword">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:21:34.964029" level="INFO">Typing text 'April' into text field '//*[@id='input_comp-lt33fcq41']'.</msg>
+<arg>//*[@id='input_comp-lt33fcq41']</arg>
+<arg>${name}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:21:34.963492" elapsed="0.175809"/>
+</kw>
+<arg>${NAME}</arg>
+<status status="PASS" start="2026-02-20T15:21:34.962599" elapsed="0.177235"/>
+</kw>
+<kw name="Input Lastname" owner="keyword">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:21:35.142993" level="INFO">Typing text 'Fullday' into text field '//*[@id='input_comp-lt33fcs1']'.</msg>
+<arg>//*[@id='input_comp-lt33fcs1']</arg>
+<arg>${lname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:21:35.142180" elapsed="0.140645"/>
+</kw>
+<arg>${LNAME}</arg>
+<status status="PASS" start="2026-02-20T15:21:35.141045" elapsed="0.142142"/>
+</kw>
+<kw name="Input Email" owner="keyword">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:21:35.285315" level="INFO">Typing text 'april@mail.scb' into text field '//*[@id='input_comp-lt33fcsf1']'.</msg>
+<arg>//*[@id='input_comp-lt33fcsf1']</arg>
+<arg>${mail}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:21:35.284778" elapsed="0.144457"/>
+</kw>
+<arg>${EMAIL}</arg>
+<status status="PASS" start="2026-02-20T15:21:35.283868" elapsed="0.146014"/>
+</kw>
+<kw name="Input Telephone" owner="keyword">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:21:35.432278" level="INFO">Typing text '067-667-6767' into text field '//*[@id='input_comp-lt33fcsi1']'.</msg>
+<arg>//*[@id='input_comp-lt33fcsi1']</arg>
+<arg>${tel}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:21:35.431759" elapsed="0.132323"/>
+</kw>
+<arg>${TELPHONE}</arg>
+<status status="PASS" start="2026-02-20T15:21:35.430687" elapsed="0.133701"/>
+</kw>
+<kw name="Input Notes" owner="keyword">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:21:35.566271" level="INFO">Typing text 'test this is our note' into text field '//*[@id='input_comp-lt33fct3']'.</msg>
+<arg>//*[@id='input_comp-lt33fct3']</arg>
+<arg>${notes}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:21:35.565736" elapsed="0.148200"/>
+</kw>
+<arg>test this is our note</arg>
+<status status="PASS" start="2026-02-20T15:21:35.564974" elapsed="0.149374"/>
+</kw>
+<kw name="Input Amount People" owner="keyword">
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>//*[@id='collection_comp-lt33fcsl1']</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-20T15:21:35.716281" elapsed="0.301458"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:21:36.018804" level="INFO">Clicking element '//*[@id='collection_comp-lt33fcsl1']'.</msg>
+<arg>//*[@id='collection_comp-lt33fcsl1']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:21:36.018181" elapsed="0.128786"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//*[@id='comp-lt33fcsl1-portal-wrapper-id']</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-20T15:21:36.147374" elapsed="0.029965"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-02-20T15:21:36.178838" level="INFO">${index} = 2</msg>
+<var>${index}</var>
+<arg>int(${amount}) - 1</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-02-20T15:21:36.177795" elapsed="0.001315"/>
+</kw>
+<if>
+<branch type="IF" condition="${index} &gt; 5">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${index}</var>
+<arg>5</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2026-02-20T15:21:36.179978" elapsed="0.000251"/>
+</kw>
+<status status="NOT RUN" start="2026-02-20T15:21:36.179351" elapsed="0.001032"/>
+</branch>
+<status status="PASS" start="2026-02-20T15:21:36.179295" elapsed="0.001192"/>
+</if>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:21:36.181176" level="INFO">Clicking element '//*[@id='menuitem-2']'.</msg>
+<arg>//*[@id='menuitem-${index}']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:21:36.180619" elapsed="0.090803"/>
+</kw>
+<arg>3</arg>
+<status status="PASS" start="2026-02-20T15:21:35.715102" elapsed="0.556658"/>
+</kw>
+<kw name="Click &quot;Yes&quot; Pet" owner="keyword">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:21:36.273709" level="INFO">Clicking element '//*[@id="comp-ltubl4ab"]/fieldset/div/label[1]/div[1]'.</msg>
+<arg>//*[@id="comp-ltubl4ab"]/fieldset/div/label[1]/div[1]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:21:36.273217" elapsed="0.093227"/>
+</kw>
+<status status="PASS" start="2026-02-20T15:21:36.272424" elapsed="0.094368"/>
+</kw>
+<kw name="Click I accepted term" owner="keyword">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:21:36.368855" level="INFO">Clicking element '//*[@class='cCdhN7']'.</msg>
+<arg>//*[@class='cCdhN7']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:21:36.368356" elapsed="0.109699"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>//*[@class='uDW_Qe wixui-button PlZyDq']</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-20T15:21:36.478494" elapsed="0.287159"/>
+</kw>
+<status status="PASS" start="2026-02-20T15:21:36.367398" elapsed="0.398500"/>
+</kw>
+<kw name="Click Submit" owner="keyword">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:21:36.767704" level="INFO">Clicking element '//*[@class='uDW_Qe wixui-button PlZyDq']'.</msg>
+<arg>//*[@class='uDW_Qe wixui-button PlZyDq']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:21:36.767271" elapsed="0.092840"/>
+</kw>
+<status status="PASS" start="2026-02-20T15:21:36.766710" elapsed="0.093640"/>
+</kw>
+<kw name="Check Firstname is" owner="keyword">
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-02-20T15:21:36.862485" level="INFO">${state} = false</msg>
+<var>${state}</var>
+<arg>${state} == 'valid'</arg>
+<arg>false</arg>
+<arg>true</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-02-20T15:21:36.861675" elapsed="0.001074"/>
+</kw>
+<kw name="Check Textbox Invalid State" owner="keyword">
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:21:36.885365" level="INFO">${result} = false</msg>
+<var>${result}</var>
+<arg>${xpath}</arg>
+<arg>aria-invalid</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:21:36.863799" elapsed="0.021833"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>${status}</arg>
+<arg>The result of valid state it's not equal with your expected. (Want: ${status} Got: ${result})</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-20T15:21:36.885942" elapsed="0.000913"/>
+</kw>
+<arg>${XPATH_FNAME}</arg>
+<arg>${state}</arg>
+<status status="PASS" start="2026-02-20T15:21:36.863032" elapsed="0.023994"/>
+</kw>
+<arg>'valid'</arg>
+<status status="PASS" start="2026-02-20T15:21:36.860901" elapsed="0.026311"/>
+</kw>
+<kw name="Check Lastname is" owner="keyword">
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-02-20T15:21:36.891236" level="INFO">${state} = false</msg>
+<var>${state}</var>
+<arg>${state} == 'valid'</arg>
+<arg>false</arg>
+<arg>true</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-02-20T15:21:36.888597" elapsed="0.003081"/>
+</kw>
+<kw name="Check Textbox Invalid State" owner="keyword">
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:21:36.918190" level="INFO">${result} = false</msg>
+<var>${result}</var>
+<arg>${xpath}</arg>
+<arg>aria-invalid</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:21:36.894831" elapsed="0.023667"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>${status}</arg>
+<arg>The result of valid state it's not equal with your expected. (Want: ${status} Got: ${result})</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-20T15:21:36.918801" elapsed="0.000895"/>
+</kw>
+<arg>${XPATH_LNAME}</arg>
+<arg>${state}</arg>
+<status status="PASS" start="2026-02-20T15:21:36.892745" elapsed="0.027122"/>
+</kw>
+<arg>'valid'</arg>
+<status status="PASS" start="2026-02-20T15:21:36.887859" elapsed="0.032166"/>
+</kw>
+<kw name="Check Telephone is" owner="keyword">
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-02-20T15:21:36.922282" level="INFO">${state} = false</msg>
+<var>${state}</var>
+<arg>${state} == 'valid'</arg>
+<arg>false</arg>
+<arg>true</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-02-20T15:21:36.921339" elapsed="0.001417"/>
+</kw>
+<kw name="Check Textbox Invalid State" owner="keyword">
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:21:36.941215" level="INFO">${result} = false</msg>
+<var>${result}</var>
+<arg>${xpath}</arg>
+<arg>aria-invalid</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:21:36.923917" elapsed="0.017697"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>${status}</arg>
+<arg>The result of valid state it's not equal with your expected. (Want: ${status} Got: ${result})</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-20T15:21:36.942311" elapsed="0.001237"/>
+</kw>
+<arg>${XPATH_TEL}</arg>
+<arg>${state}</arg>
+<status status="PASS" start="2026-02-20T15:21:36.923158" elapsed="0.020708"/>
+</kw>
+<arg>'valid'</arg>
+<status status="PASS" start="2026-02-20T15:21:36.920584" elapsed="0.023498"/>
+</kw>
+<kw name="Check Email is" owner="keyword">
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-02-20T15:21:36.946502" level="INFO">${state} = false</msg>
+<var>${state}</var>
+<arg>${state} == 'valid'</arg>
+<arg>false</arg>
+<arg>true</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-02-20T15:21:36.945608" elapsed="0.001218"/>
+</kw>
+<kw name="Check Textbox Invalid State" owner="keyword">
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:21:36.966895" level="INFO">${result} = false</msg>
+<var>${result}</var>
+<arg>${xpath}</arg>
+<arg>aria-invalid</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:21:36.948140" elapsed="0.018997"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>${status}</arg>
+<arg>The result of valid state it's not equal with your expected. (Want: ${status} Got: ${result})</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-20T15:21:36.967472" elapsed="0.001132"/>
+</kw>
+<arg>${XPATH_MAIL}</arg>
+<arg>${state}</arg>
+<status status="PASS" start="2026-02-20T15:21:36.947185" elapsed="0.021666"/>
+</kw>
+<arg>'valid'</arg>
+<status status="PASS" start="2026-02-20T15:21:36.944728" elapsed="0.024300"/>
+</kw>
+<kw name="Check Number of Adults is" owner="keyword">
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-02-20T15:21:36.971448" level="INFO">${state} = false</msg>
+<var>${state}</var>
+<arg>${state} == 'valid'</arg>
+<arg>false</arg>
+<arg>true</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-02-20T15:21:36.970477" elapsed="0.001244"/>
+</kw>
+<kw name="Check Textbox Invalid State" owner="keyword">
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:21:36.996964" level="INFO">${result} = false</msg>
+<var>${result}</var>
+<arg>${xpath}</arg>
+<arg>aria-invalid</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:21:36.972994" elapsed="0.024360"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>${status}</arg>
+<arg>The result of valid state it's not equal with your expected. (Want: ${status} Got: ${result})</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-20T15:21:36.997668" elapsed="0.000904"/>
+</kw>
+<arg>${XPATH_ADULTS_NO}</arg>
+<arg>${state}</arg>
+<status status="PASS" start="2026-02-20T15:21:36.972143" elapsed="0.026608"/>
+</kw>
+<arg>'valid'</arg>
+<status status="PASS" start="2026-02-20T15:21:36.969683" elapsed="0.029202"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-02-20T15:21:38.000156" level="INFO">Slept 1 second.</msg>
+<arg>1</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-02-20T15:21:36.999404" elapsed="1.001441"/>
+</kw>
+<kw name="Check Accept Terms is" owner="keyword">
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-02-20T15:21:38.003290" level="INFO">${state} = false</msg>
+<var>${state}</var>
+<arg>${state} == 'valid'</arg>
+<arg>false</arg>
+<arg>true</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-02-20T15:21:38.002237" elapsed="0.001370"/>
+</kw>
+<kw name="Check Textbox Invalid State" owner="keyword">
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:21:38.036598" level="INFO">${result} = false</msg>
+<var>${result}</var>
+<arg>${xpath}</arg>
+<arg>aria-invalid</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:21:38.005644" elapsed="0.031309"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>${status}</arg>
+<arg>The result of valid state it's not equal with your expected. (Want: ${status} Got: ${result})</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-20T15:21:38.037385" elapsed="0.000985"/>
+</kw>
+<arg>${XPATH_ACCEPT_TERMS}</arg>
+<arg>${state}</arg>
+<status status="PASS" start="2026-02-20T15:21:38.004373" elapsed="0.034175"/>
+</kw>
+<arg>'valid'</arg>
+<status status="PASS" start="2026-02-20T15:21:38.001476" elapsed="0.037208"/>
+</kw>
+<kw name="Close All Browsers" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-02-20T15:21:38.040203" elapsed="2.289209"/>
+</kw>
+<tag>Happy Case</tag>
+<status status="PASS" start="2026-02-20T15:21:27.585982" elapsed="12.744342"/>
+</test>
+<test id="s1-s1-t2" name="Required Firstname to submit" line="32">
+<kw name="Open Browser CU Hotel" owner="keyword">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:21:40.349661" level="INFO">Opening browser 'chrome' to base url 'https://panaryco.wixsite.com/myhotel?utm_source=chatgpt.com'.</msg>
+<arg>${WEB_URL}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-20T15:21:40.349184" elapsed="2.263333"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-02-20T15:21:42.613034" elapsed="0.079814"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-02-20T15:21:47.695324" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-02-20T15:21:42.693488" elapsed="5.002523"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>//*[@class='LWbAav Kv1aVt']</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-20T15:21:47.696397" elapsed="0.286974"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>//*[@class='JVi7i2 comp-lt33fcq1 wixui-form']</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-20T15:21:47.983847" elapsed="0.294036"/>
+</kw>
+<status status="PASS" start="2026-02-20T15:21:40.348444" elapsed="7.929820"/>
+</kw>
+<kw name="Input Lastname" owner="keyword">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:21:48.280245" level="INFO">Typing text 'Fullday' into text field '//*[@id='input_comp-lt33fcs1']'.</msg>
+<arg>//*[@id='input_comp-lt33fcs1']</arg>
+<arg>${lname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:21:48.279764" elapsed="0.190483"/>
+</kw>
+<arg>${LNAME}</arg>
+<status status="PASS" start="2026-02-20T15:21:48.278931" elapsed="0.191635"/>
+</kw>
+<kw name="Input Email" owner="keyword">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:21:48.472818" level="INFO">Typing text 'april@mail.scb' into text field '//*[@id='input_comp-lt33fcsf1']'.</msg>
+<arg>//*[@id='input_comp-lt33fcsf1']</arg>
+<arg>${mail}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:21:48.472163" elapsed="0.146481"/>
+</kw>
+<arg>${EMAIL}</arg>
+<status status="PASS" start="2026-02-20T15:21:48.471232" elapsed="0.147905"/>
+</kw>
+<kw name="Input Telephone" owner="keyword">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:21:48.621246" level="INFO">Typing text '067-667-6767' into text field '//*[@id='input_comp-lt33fcsi1']'.</msg>
+<arg>//*[@id='input_comp-lt33fcsi1']</arg>
+<arg>${tel}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:21:48.620713" elapsed="0.146442"/>
+</kw>
+<arg>${TELPHONE}</arg>
+<status status="PASS" start="2026-02-20T15:21:48.619886" elapsed="0.147730"/>
+</kw>
+<kw name="Input Notes" owner="keyword">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:21:48.769966" level="INFO">Typing text 'None' into text field '//*[@id='input_comp-lt33fct3']'.</msg>
+<arg>//*[@id='input_comp-lt33fct3']</arg>
+<arg>${notes}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:21:48.769343" elapsed="0.119159"/>
+</kw>
+<arg>${NONE}</arg>
+<status status="PASS" start="2026-02-20T15:21:48.768292" elapsed="0.120660"/>
+</kw>
+<kw name="Input Amount People" owner="keyword">
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>//*[@id='collection_comp-lt33fcsl1']</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-20T15:21:48.890683" elapsed="0.291111"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:21:49.182855" level="INFO">Clicking element '//*[@id='collection_comp-lt33fcsl1']'.</msg>
+<arg>//*[@id='collection_comp-lt33fcsl1']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:21:49.182265" elapsed="0.092586"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//*[@id='comp-lt33fcsl1-portal-wrapper-id']</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-20T15:21:49.275340" elapsed="0.044832"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-02-20T15:21:49.321403" level="INFO">${index} = 2</msg>
+<var>${index}</var>
+<arg>int(${amount}) - 1</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-02-20T15:21:49.320594" elapsed="0.001060"/>
+</kw>
+<if>
+<branch type="IF" condition="${index} &gt; 5">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${index}</var>
+<arg>5</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2026-02-20T15:21:49.322553" elapsed="0.000316"/>
+</kw>
+<status status="NOT RUN" start="2026-02-20T15:21:49.321874" elapsed="0.001190"/>
+</branch>
+<status status="PASS" start="2026-02-20T15:21:49.321830" elapsed="0.001371"/>
+</if>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:21:49.324063" level="INFO">Clicking element '//*[@id='menuitem-2']'.</msg>
+<arg>//*[@id='menuitem-${index}']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:21:49.323383" elapsed="0.083427"/>
+</kw>
+<arg>3</arg>
+<status status="PASS" start="2026-02-20T15:21:48.889832" elapsed="0.517232"/>
+</kw>
+<kw name="Click &quot;Yes&quot; Pet" owner="keyword">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:21:49.408706" level="INFO">Clicking element '//*[@id="comp-ltubl4ab"]/fieldset/div/label[1]/div[1]'.</msg>
+<arg>//*[@id="comp-ltubl4ab"]/fieldset/div/label[1]/div[1]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:21:49.408309" elapsed="0.117557"/>
+</kw>
+<status status="PASS" start="2026-02-20T15:21:49.407630" elapsed="0.118501"/>
+</kw>
+<kw name="Click I accepted term" owner="keyword">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:21:49.527706" level="INFO">Clicking element '//*[@class='cCdhN7']'.</msg>
+<arg>//*[@class='cCdhN7']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:21:49.527299" elapsed="0.093044"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>//*[@class='uDW_Qe wixui-button PlZyDq']</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-20T15:21:49.620810" elapsed="0.290499"/>
+</kw>
+<status status="PASS" start="2026-02-20T15:21:49.526657" elapsed="0.384906"/>
+</kw>
+<kw name="Click Submit" owner="keyword">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:21:49.913100" level="INFO">Clicking element '//*[@class='uDW_Qe wixui-button PlZyDq']'.</msg>
+<arg>//*[@class='uDW_Qe wixui-button PlZyDq']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:21:49.912703" elapsed="0.088494"/>
+</kw>
+<status status="PASS" start="2026-02-20T15:21:49.912065" elapsed="0.089464"/>
+</kw>
+<kw name="Check Firstname is" owner="keyword">
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-02-20T15:21:50.004592" level="INFO">${state} = true</msg>
+<var>${state}</var>
+<arg>${state} == 'valid'</arg>
+<arg>false</arg>
+<arg>true</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-02-20T15:21:50.003359" elapsed="0.001611"/>
+</kw>
+<kw name="Check Textbox Invalid State" owner="keyword">
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:21:50.034163" level="INFO">${result} = true</msg>
+<var>${result}</var>
+<arg>${xpath}</arg>
+<arg>aria-invalid</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:21:50.006124" elapsed="0.028337"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>${status}</arg>
+<arg>The result of valid state it's not equal with your expected. (Want: ${status} Got: ${result})</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-20T15:21:50.034850" elapsed="0.001120"/>
+</kw>
+<arg>${XPATH_FNAME}</arg>
+<arg>${state}</arg>
+<status status="PASS" start="2026-02-20T15:21:50.005308" elapsed="0.030934"/>
+</kw>
+<arg>'invalid'</arg>
+<status status="PASS" start="2026-02-20T15:21:50.002329" elapsed="0.034163"/>
+</kw>
+<kw name="Check Lastname is" owner="keyword">
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-02-20T15:21:50.038770" level="INFO">${state} = false</msg>
+<var>${state}</var>
+<arg>${state} == 'valid'</arg>
+<arg>false</arg>
+<arg>true</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-02-20T15:21:50.037793" elapsed="0.001231"/>
+</kw>
+<kw name="Check Textbox Invalid State" owner="keyword">
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:21:50.057244" level="INFO">${result} = false</msg>
+<var>${result}</var>
+<arg>${xpath}</arg>
+<arg>aria-invalid</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:21:50.040210" elapsed="0.017324"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>${status}</arg>
+<arg>The result of valid state it's not equal with your expected. (Want: ${status} Got: ${result})</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-20T15:21:50.057846" elapsed="0.001209"/>
+</kw>
+<arg>${XPATH_LNAME}</arg>
+<arg>${state}</arg>
+<status status="PASS" start="2026-02-20T15:21:50.039386" elapsed="0.019938"/>
+</kw>
+<arg>'valid'</arg>
+<status status="PASS" start="2026-02-20T15:21:50.037046" elapsed="0.022508"/>
+</kw>
+<kw name="Check Telephone is" owner="keyword">
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-02-20T15:21:50.061698" level="INFO">${state} = false</msg>
+<var>${state}</var>
+<arg>${state} == 'valid'</arg>
+<arg>false</arg>
+<arg>true</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-02-20T15:21:50.060988" elapsed="0.001143"/>
+</kw>
+<kw name="Check Textbox Invalid State" owner="keyword">
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:21:50.083755" level="INFO">${result} = false</msg>
+<var>${result}</var>
+<arg>${xpath}</arg>
+<arg>aria-invalid</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:21:50.063365" elapsed="0.020692"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>${status}</arg>
+<arg>The result of valid state it's not equal with your expected. (Want: ${status} Got: ${result})</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-20T15:21:50.084470" elapsed="0.001139"/>
+</kw>
+<arg>${XPATH_TEL}</arg>
+<arg>${state}</arg>
+<status status="PASS" start="2026-02-20T15:21:50.062473" elapsed="0.023387"/>
+</kw>
+<arg>'valid'</arg>
+<status status="PASS" start="2026-02-20T15:21:50.060167" elapsed="0.025892"/>
+</kw>
+<kw name="Check Email is" owner="keyword">
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-02-20T15:21:50.088919" level="INFO">${state} = false</msg>
+<var>${state}</var>
+<arg>${state} == 'valid'</arg>
+<arg>false</arg>
+<arg>true</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-02-20T15:21:50.087684" elapsed="0.001880"/>
+</kw>
+<kw name="Check Textbox Invalid State" owner="keyword">
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:21:50.124401" level="INFO">${result} = false</msg>
+<var>${result}</var>
+<arg>${xpath}</arg>
+<arg>aria-invalid</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:21:50.091067" elapsed="0.033672"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>${status}</arg>
+<arg>The result of valid state it's not equal with your expected. (Want: ${status} Got: ${result})</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-20T15:21:50.125142" elapsed="0.001268"/>
+</kw>
+<arg>${XPATH_MAIL}</arg>
+<arg>${state}</arg>
+<status status="PASS" start="2026-02-20T15:21:50.090023" elapsed="0.036698"/>
+</kw>
+<arg>'valid'</arg>
+<status status="PASS" start="2026-02-20T15:21:50.086893" elapsed="0.040068"/>
+</kw>
+<kw name="Check Number of Adults is" owner="keyword">
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-02-20T15:21:50.129791" level="INFO">${state} = false</msg>
+<var>${state}</var>
+<arg>${state} == 'valid'</arg>
+<arg>false</arg>
+<arg>true</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-02-20T15:21:50.128824" elapsed="0.001517"/>
+</kw>
+<kw name="Check Textbox Invalid State" owner="keyword">
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:21:50.151272" level="INFO">${result} = false</msg>
+<var>${result}</var>
+<arg>${xpath}</arg>
+<arg>aria-invalid</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:21:50.131395" elapsed="0.020314"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>${status}</arg>
+<arg>The result of valid state it's not equal with your expected. (Want: ${status} Got: ${result})</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-20T15:21:50.152021" elapsed="0.001015"/>
+</kw>
+<arg>${XPATH_ADULTS_NO}</arg>
+<arg>${state}</arg>
+<status status="PASS" start="2026-02-20T15:21:50.130735" elapsed="0.022516"/>
+</kw>
+<arg>'valid'</arg>
+<status status="PASS" start="2026-02-20T15:21:50.127865" elapsed="0.025617"/>
+</kw>
+<kw name="Close All Browsers" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-02-20T15:21:50.154080" elapsed="2.290816"/>
+</kw>
+<tag>Bad Case</tag>
+<status status="PASS" start="2026-02-20T15:21:40.337465" elapsed="12.108034"/>
+</test>
+<test id="s1-s1-t3" name="Required Lastname to submit" line="53">
+<kw name="Open Browser CU Hotel" owner="keyword">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:21:52.465279" level="INFO">Opening browser 'chrome' to base url 'https://panaryco.wixsite.com/myhotel?utm_source=chatgpt.com'.</msg>
+<arg>${WEB_URL}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-20T15:21:52.464792" elapsed="2.102864"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-02-20T15:21:54.568129" elapsed="0.085356"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-02-20T15:21:59.655530" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-02-20T15:21:54.653883" elapsed="5.002405"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>//*[@class='LWbAav Kv1aVt']</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-20T15:21:59.656749" elapsed="0.290807"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>//*[@class='JVi7i2 comp-lt33fcq1 wixui-form']</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-20T15:21:59.948113" elapsed="0.295076"/>
+</kw>
+<status status="PASS" start="2026-02-20T15:21:52.463905" elapsed="7.779650"/>
+</kw>
+<kw name="Input Firstname" owner="keyword">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:00.245572" level="INFO">Typing text 'April' into text field '//*[@id='input_comp-lt33fcq41']'.</msg>
+<arg>//*[@id='input_comp-lt33fcq41']</arg>
+<arg>${name}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:00.245093" elapsed="0.165237"/>
+</kw>
+<arg>${NAME}</arg>
+<status status="PASS" start="2026-02-20T15:22:00.244160" elapsed="0.166485"/>
+</kw>
+<kw name="Input Email" owner="keyword">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:00.412954" level="INFO">Typing text 'april@mail.scb' into text field '//*[@id='input_comp-lt33fcsf1']'.</msg>
+<arg>//*[@id='input_comp-lt33fcsf1']</arg>
+<arg>${mail}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:00.412246" elapsed="0.167324"/>
+</kw>
+<arg>${EMAIL}</arg>
+<status status="PASS" start="2026-02-20T15:22:00.411290" elapsed="0.168778"/>
+</kw>
+<kw name="Input Telephone" owner="keyword">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:00.582224" level="INFO">Typing text '067-667-6767' into text field '//*[@id='input_comp-lt33fcsi1']'.</msg>
+<arg>//*[@id='input_comp-lt33fcsi1']</arg>
+<arg>${tel}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:00.581695" elapsed="0.166335"/>
+</kw>
+<arg>${TELPHONE}</arg>
+<status status="PASS" start="2026-02-20T15:22:00.580751" elapsed="0.167789"/>
+</kw>
+<kw name="Input Notes" owner="keyword">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:00.750534" level="INFO">Typing text 'None' into text field '//*[@id='input_comp-lt33fct3']'.</msg>
+<arg>//*[@id='input_comp-lt33fct3']</arg>
+<arg>${notes}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:00.750047" elapsed="0.113807"/>
+</kw>
+<arg>${NONE}</arg>
+<status status="PASS" start="2026-02-20T15:22:00.749206" elapsed="0.115059"/>
+</kw>
+<kw name="Input Amount People" owner="keyword">
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>//*[@id='collection_comp-lt33fcsl1']</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-20T15:22:00.866129" elapsed="0.309422"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:01.176763" level="INFO">Clicking element '//*[@id='collection_comp-lt33fcsl1']'.</msg>
+<arg>//*[@id='collection_comp-lt33fcsl1']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:01.176203" elapsed="0.105741"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//*[@id='comp-lt33fcsl1-portal-wrapper-id']</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-20T15:22:01.282496" elapsed="0.080494"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-02-20T15:22:01.364633" level="INFO">${index} = 2</msg>
+<var>${index}</var>
+<arg>int(${amount}) - 1</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-02-20T15:22:01.363532" elapsed="0.001366"/>
+</kw>
+<if>
+<branch type="IF" condition="${index} &gt; 5">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${index}</var>
+<arg>5</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2026-02-20T15:22:01.365847" elapsed="0.000339"/>
+</kw>
+<status status="NOT RUN" start="2026-02-20T15:22:01.365139" elapsed="0.001265"/>
+</branch>
+<status status="PASS" start="2026-02-20T15:22:01.365082" elapsed="0.001468"/>
+</if>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:01.367538" level="INFO">Clicking element '//*[@id='menuitem-2']'.</msg>
+<arg>//*[@id='menuitem-${index}']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:01.366765" elapsed="0.089209"/>
+</kw>
+<arg>3</arg>
+<status status="PASS" start="2026-02-20T15:22:00.865097" elapsed="0.591216"/>
+</kw>
+<kw name="Click &quot;Yes&quot; Pet" owner="keyword">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:01.458888" level="INFO">Clicking element '//*[@id="comp-ltubl4ab"]/fieldset/div/label[1]/div[1]'.</msg>
+<arg>//*[@id="comp-ltubl4ab"]/fieldset/div/label[1]/div[1]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:01.458228" elapsed="0.091251"/>
+</kw>
+<status status="PASS" start="2026-02-20T15:22:01.457151" elapsed="0.092659"/>
+</kw>
+<kw name="Click I accepted term" owner="keyword">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:01.551727" level="INFO">Clicking element '//*[@class='cCdhN7']'.</msg>
+<arg>//*[@class='cCdhN7']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:01.551271" elapsed="0.090217"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>//*[@class='uDW_Qe wixui-button PlZyDq']</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-20T15:22:01.642102" elapsed="0.292790"/>
+</kw>
+<status status="PASS" start="2026-02-20T15:22:01.550359" elapsed="0.384892"/>
+</kw>
+<kw name="Click Submit" owner="keyword">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:01.937118" level="INFO">Clicking element '//*[@class='uDW_Qe wixui-button PlZyDq']'.</msg>
+<arg>//*[@class='uDW_Qe wixui-button PlZyDq']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:01.936684" elapsed="0.092800"/>
+</kw>
+<status status="PASS" start="2026-02-20T15:22:01.935877" elapsed="0.093973"/>
+</kw>
+<kw name="Check Firstname is" owner="keyword">
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-02-20T15:22:02.032558" level="INFO">${state} = false</msg>
+<var>${state}</var>
+<arg>${state} == 'valid'</arg>
+<arg>false</arg>
+<arg>true</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-02-20T15:22:02.031543" elapsed="0.001386"/>
+</kw>
+<kw name="Check Textbox Invalid State" owner="keyword">
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:02.065778" level="INFO">${result} = false</msg>
+<var>${result}</var>
+<arg>${xpath}</arg>
+<arg>aria-invalid</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:02.034868" elapsed="0.031219"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>${status}</arg>
+<arg>The result of valid state it's not equal with your expected. (Want: ${status} Got: ${result})</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-20T15:22:02.066445" elapsed="0.001031"/>
+</kw>
+<arg>${XPATH_FNAME}</arg>
+<arg>${state}</arg>
+<status status="PASS" start="2026-02-20T15:22:02.033367" elapsed="0.034298"/>
+</kw>
+<arg>'valid'</arg>
+<status status="PASS" start="2026-02-20T15:22:02.030667" elapsed="0.037157"/>
+</kw>
+<kw name="Check Lastname is" owner="keyword">
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-02-20T15:22:02.069975" level="INFO">${state} = true</msg>
+<var>${state}</var>
+<arg>${state} == 'valid'</arg>
+<arg>false</arg>
+<arg>true</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-02-20T15:22:02.069247" elapsed="0.000941"/>
+</kw>
+<kw name="Check Textbox Invalid State" owner="keyword">
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:02.103983" level="INFO">${result} = true</msg>
+<var>${result}</var>
+<arg>${xpath}</arg>
+<arg>aria-invalid</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:02.071833" elapsed="0.033015"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>${status}</arg>
+<arg>The result of valid state it's not equal with your expected. (Want: ${status} Got: ${result})</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-20T15:22:02.105593" elapsed="0.001456"/>
+</kw>
+<arg>${XPATH_LNAME}</arg>
+<arg>${state}</arg>
+<status status="PASS" start="2026-02-20T15:22:02.070486" elapsed="0.036777"/>
+</kw>
+<arg>'invalid'</arg>
+<status status="PASS" start="2026-02-20T15:22:02.068469" elapsed="0.038941"/>
+</kw>
+<kw name="Check Telephone is" owner="keyword">
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-02-20T15:22:02.109884" level="INFO">${state} = false</msg>
+<var>${state}</var>
+<arg>${state} == 'valid'</arg>
+<arg>false</arg>
+<arg>true</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-02-20T15:22:02.108879" elapsed="0.001388"/>
+</kw>
+<kw name="Check Textbox Invalid State" owner="keyword">
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:02.132295" level="INFO">${result} = false</msg>
+<var>${result}</var>
+<arg>${xpath}</arg>
+<arg>aria-invalid</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:02.111813" elapsed="0.020899"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>${status}</arg>
+<arg>The result of valid state it's not equal with your expected. (Want: ${status} Got: ${result})</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-20T15:22:02.133315" elapsed="0.001402"/>
+</kw>
+<arg>${XPATH_TEL}</arg>
+<arg>${state}</arg>
+<status status="PASS" start="2026-02-20T15:22:02.110833" elapsed="0.024172"/>
+</kw>
+<arg>'valid'</arg>
+<status status="PASS" start="2026-02-20T15:22:02.107993" elapsed="0.027232"/>
+</kw>
+<kw name="Check Email is" owner="keyword">
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-02-20T15:22:02.138000" level="INFO">${state} = false</msg>
+<var>${state}</var>
+<arg>${state} == 'valid'</arg>
+<arg>false</arg>
+<arg>true</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-02-20T15:22:02.136997" elapsed="0.001568"/>
+</kw>
+<kw name="Check Textbox Invalid State" owner="keyword">
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:02.193854" level="INFO">${result} = false</msg>
+<var>${result}</var>
+<arg>${xpath}</arg>
+<arg>aria-invalid</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:02.140054" elapsed="0.054433"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>${status}</arg>
+<arg>The result of valid state it's not equal with your expected. (Want: ${status} Got: ${result})</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-20T15:22:02.194957" elapsed="0.001394"/>
+</kw>
+<arg>${XPATH_MAIL}</arg>
+<arg>${state}</arg>
+<status status="PASS" start="2026-02-20T15:22:02.139078" elapsed="0.057588"/>
+</kw>
+<arg>'valid'</arg>
+<status status="PASS" start="2026-02-20T15:22:02.136001" elapsed="0.060916"/>
+</kw>
+<kw name="Check Number of Adults is" owner="keyword">
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-02-20T15:22:02.198871" level="INFO">${state} = false</msg>
+<var>${state}</var>
+<arg>${state} == 'valid'</arg>
+<arg>false</arg>
+<arg>true</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-02-20T15:22:02.198174" elapsed="0.001002"/>
+</kw>
+<kw name="Check Textbox Invalid State" owner="keyword">
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:02.221685" level="INFO">${result} = false</msg>
+<var>${result}</var>
+<arg>${xpath}</arg>
+<arg>aria-invalid</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:02.200193" elapsed="0.021941"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>${status}</arg>
+<arg>The result of valid state it's not equal with your expected. (Want: ${status} Got: ${result})</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-20T15:22:02.222934" elapsed="0.001391"/>
+</kw>
+<arg>${XPATH_ADULTS_NO}</arg>
+<arg>${state}</arg>
+<status status="PASS" start="2026-02-20T15:22:02.199489" elapsed="0.025113"/>
+</kw>
+<arg>'valid'</arg>
+<status status="PASS" start="2026-02-20T15:22:02.197530" elapsed="0.027233"/>
+</kw>
+<kw name="Close All Browsers" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-02-20T15:22:02.225451" elapsed="2.270348"/>
+</kw>
+<tag>Bad Case</tag>
+<status status="PASS" start="2026-02-20T15:21:52.452507" elapsed="12.044084"/>
+</test>
+<test id="s1-s1-t4" name="Required Telephone to submit" line="73">
+<kw name="Open Browser CU Hotel" owner="keyword">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:04.517090" level="INFO">Opening browser 'chrome' to base url 'https://panaryco.wixsite.com/myhotel?utm_source=chatgpt.com'.</msg>
+<arg>${WEB_URL}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-20T15:22:04.516600" elapsed="2.351584"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-02-20T15:22:06.868682" elapsed="0.085769"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-02-20T15:22:11.956371" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-02-20T15:22:06.954919" elapsed="5.002580"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>//*[@class='LWbAav Kv1aVt']</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-20T15:22:11.958061" elapsed="0.286562"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>//*[@class='JVi7i2 comp-lt33fcq1 wixui-form']</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-20T15:22:12.245048" elapsed="0.297685"/>
+</kw>
+<status status="PASS" start="2026-02-20T15:22:04.515813" elapsed="8.027330"/>
+</kw>
+<kw name="Input Firstname" owner="keyword">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:12.545095" level="INFO">Typing text 'April' into text field '//*[@id='input_comp-lt33fcq41']'.</msg>
+<arg>//*[@id='input_comp-lt33fcq41']</arg>
+<arg>${name}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:12.544625" elapsed="0.188998"/>
+</kw>
+<arg>${NAME}</arg>
+<status status="PASS" start="2026-02-20T15:22:12.543791" elapsed="0.190175"/>
+</kw>
+<kw name="Input Lastname" owner="keyword">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:12.736068" level="INFO">Typing text 'Fullday' into text field '//*[@id='input_comp-lt33fcs1']'.</msg>
+<arg>//*[@id='input_comp-lt33fcs1']</arg>
+<arg>${lname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:12.735440" elapsed="0.143730"/>
+</kw>
+<arg>${LNAME}</arg>
+<status status="PASS" start="2026-02-20T15:22:12.734531" elapsed="0.145031"/>
+</kw>
+<kw name="Input Email" owner="keyword">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:12.881851" level="INFO">Typing text 'april@mail.scb' into text field '//*[@id='input_comp-lt33fcsf1']'.</msg>
+<arg>//*[@id='input_comp-lt33fcsf1']</arg>
+<arg>${mail}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:12.881160" elapsed="0.154890"/>
+</kw>
+<arg>${EMAIL}</arg>
+<status status="PASS" start="2026-02-20T15:22:12.880230" elapsed="0.156240"/>
+</kw>
+<kw name="Input Notes" owner="keyword">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:13.039037" level="INFO">Typing text 'None' into text field '//*[@id='input_comp-lt33fct3']'.</msg>
+<arg>//*[@id='input_comp-lt33fct3']</arg>
+<arg>${notes}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:13.038420" elapsed="0.126475"/>
+</kw>
+<arg>${NONE}</arg>
+<status status="PASS" start="2026-02-20T15:22:13.037220" elapsed="0.128023"/>
+</kw>
+<kw name="Input Amount People" owner="keyword">
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>//*[@id='collection_comp-lt33fcsl1']</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-20T15:22:13.166860" elapsed="0.301376"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:13.469453" level="INFO">Clicking element '//*[@id='collection_comp-lt33fcsl1']'.</msg>
+<arg>//*[@id='collection_comp-lt33fcsl1']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:13.468731" elapsed="0.103206"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//*[@id='comp-lt33fcsl1-portal-wrapper-id']</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-20T15:22:13.572651" elapsed="0.046369"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-02-20T15:22:13.620380" level="INFO">${index} = 2</msg>
+<var>${index}</var>
+<arg>int(${amount}) - 1</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-02-20T15:22:13.619555" elapsed="0.001261"/>
+</kw>
+<if>
+<branch type="IF" condition="${index} &gt; 5">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${index}</var>
+<arg>5</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2026-02-20T15:22:13.621572" elapsed="0.000256"/>
+</kw>
+<status status="NOT RUN" start="2026-02-20T15:22:13.621101" elapsed="0.000909"/>
+</branch>
+<status status="PASS" start="2026-02-20T15:22:13.621058" elapsed="0.001033"/>
+</if>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:13.622755" level="INFO">Clicking element '//*[@id='menuitem-2']'.</msg>
+<arg>//*[@id='menuitem-${index}']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:13.622240" elapsed="0.093999"/>
+</kw>
+<arg>3</arg>
+<status status="PASS" start="2026-02-20T15:22:13.166018" elapsed="0.550601"/>
+</kw>
+<kw name="Click &quot;Yes&quot; Pet" owner="keyword">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:13.718401" level="INFO">Clicking element '//*[@id="comp-ltubl4ab"]/fieldset/div/label[1]/div[1]'.</msg>
+<arg>//*[@id="comp-ltubl4ab"]/fieldset/div/label[1]/div[1]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:13.717953" elapsed="0.087539"/>
+</kw>
+<status status="PASS" start="2026-02-20T15:22:13.717231" elapsed="0.088627"/>
+</kw>
+<kw name="Click I accepted term" owner="keyword">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:13.807618" level="INFO">Clicking element '//*[@class='cCdhN7']'.</msg>
+<arg>//*[@class='cCdhN7']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:13.807175" elapsed="0.094349"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>//*[@class='uDW_Qe wixui-button PlZyDq']</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-20T15:22:13.901851" elapsed="0.296324"/>
+</kw>
+<status status="PASS" start="2026-02-20T15:22:13.806455" elapsed="0.391980"/>
+</kw>
+<kw name="Click Submit" owner="keyword">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:14.199995" level="INFO">Clicking element '//*[@class='uDW_Qe wixui-button PlZyDq']'.</msg>
+<arg>//*[@class='uDW_Qe wixui-button PlZyDq']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:14.199613" elapsed="0.085053"/>
+</kw>
+<status status="PASS" start="2026-02-20T15:22:14.198984" elapsed="0.085925"/>
+</kw>
+<kw name="Check Firstname is" owner="keyword">
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-02-20T15:22:14.287777" level="INFO">${state} = false</msg>
+<var>${state}</var>
+<arg>${state} == 'valid'</arg>
+<arg>false</arg>
+<arg>true</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-02-20T15:22:14.286486" elapsed="0.001659"/>
+</kw>
+<kw name="Check Textbox Invalid State" owner="keyword">
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:14.312919" level="INFO">${result} = false</msg>
+<var>${result}</var>
+<arg>${xpath}</arg>
+<arg>aria-invalid</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:14.289652" elapsed="0.023643"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>${status}</arg>
+<arg>The result of valid state it's not equal with your expected. (Want: ${status} Got: ${result})</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-20T15:22:14.313608" elapsed="0.001159"/>
+</kw>
+<arg>${XPATH_FNAME}</arg>
+<arg>${state}</arg>
+<status status="PASS" start="2026-02-20T15:22:14.288669" elapsed="0.026384"/>
+</kw>
+<arg>'valid'</arg>
+<status status="PASS" start="2026-02-20T15:22:14.285544" elapsed="0.029771"/>
+</kw>
+<kw name="Check Lastname is" owner="keyword">
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-02-20T15:22:14.317282" level="INFO">${state} = false</msg>
+<var>${state}</var>
+<arg>${state} == 'valid'</arg>
+<arg>false</arg>
+<arg>true</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-02-20T15:22:14.316626" elapsed="0.000852"/>
+</kw>
+<kw name="Check Textbox Invalid State" owner="keyword">
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:14.339638" level="INFO">${result} = false</msg>
+<var>${result}</var>
+<arg>${xpath}</arg>
+<arg>aria-invalid</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:14.318445" elapsed="0.021511"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>${status}</arg>
+<arg>The result of valid state it's not equal with your expected. (Want: ${status} Got: ${result})</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-20T15:22:14.340258" elapsed="0.000895"/>
+</kw>
+<arg>${XPATH_LNAME}</arg>
+<arg>${state}</arg>
+<status status="PASS" start="2026-02-20T15:22:14.317759" elapsed="0.023702"/>
+</kw>
+<arg>'valid'</arg>
+<status status="PASS" start="2026-02-20T15:22:14.315989" elapsed="0.026069"/>
+</kw>
+<kw name="Check Telephone is" owner="keyword">
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-02-20T15:22:14.344332" level="INFO">${state} = true</msg>
+<var>${state}</var>
+<arg>${state} == 'valid'</arg>
+<arg>false</arg>
+<arg>true</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-02-20T15:22:14.343611" elapsed="0.000928"/>
+</kw>
+<kw name="Check Textbox Invalid State" owner="keyword">
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:14.365422" level="INFO">${result} = true</msg>
+<var>${result}</var>
+<arg>${xpath}</arg>
+<arg>aria-invalid</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:14.345603" elapsed="0.020402"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>${status}</arg>
+<arg>The result of valid state it's not equal with your expected. (Want: ${status} Got: ${result})</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-20T15:22:14.366499" elapsed="0.001128"/>
+</kw>
+<arg>${XPATH_TEL}</arg>
+<arg>${state}</arg>
+<status status="PASS" start="2026-02-20T15:22:14.344836" elapsed="0.023123"/>
+</kw>
+<arg>'invalid'</arg>
+<status status="PASS" start="2026-02-20T15:22:14.342691" elapsed="0.025506"/>
+</kw>
+<kw name="Check Email is" owner="keyword">
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-02-20T15:22:14.370135" level="INFO">${state} = false</msg>
+<var>${state}</var>
+<arg>${state} == 'valid'</arg>
+<arg>false</arg>
+<arg>true</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-02-20T15:22:14.369399" elapsed="0.001268"/>
+</kw>
+<kw name="Check Textbox Invalid State" owner="keyword">
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:14.389717" level="INFO">${result} = false</msg>
+<var>${result}</var>
+<arg>${xpath}</arg>
+<arg>aria-invalid</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:14.372628" elapsed="0.017559"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>${status}</arg>
+<arg>The result of valid state it's not equal with your expected. (Want: ${status} Got: ${result})</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-20T15:22:14.390496" elapsed="0.001467"/>
+</kw>
+<arg>${XPATH_MAIL}</arg>
+<arg>${state}</arg>
+<status status="PASS" start="2026-02-20T15:22:14.371087" elapsed="0.021151"/>
+</kw>
+<arg>'valid'</arg>
+<status status="PASS" start="2026-02-20T15:22:14.368772" elapsed="0.023667"/>
+</kw>
+<kw name="Check Number of Adults is" owner="keyword">
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-02-20T15:22:14.394455" level="INFO">${state} = false</msg>
+<var>${state}</var>
+<arg>${state} == 'valid'</arg>
+<arg>false</arg>
+<arg>true</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-02-20T15:22:14.393745" elapsed="0.000959"/>
+</kw>
+<kw name="Check Textbox Invalid State" owner="keyword">
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:14.418170" level="INFO">${result} = false</msg>
+<var>${result}</var>
+<arg>${xpath}</arg>
+<arg>aria-invalid</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:14.395687" elapsed="0.022943"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>${status}</arg>
+<arg>The result of valid state it's not equal with your expected. (Want: ${status} Got: ${result})</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-20T15:22:14.418926" elapsed="0.001126"/>
+</kw>
+<arg>${XPATH_ADULTS_NO}</arg>
+<arg>${state}</arg>
+<status status="PASS" start="2026-02-20T15:22:14.394967" elapsed="0.025262"/>
+</kw>
+<arg>'valid'</arg>
+<status status="PASS" start="2026-02-20T15:22:14.393012" elapsed="0.027352"/>
+</kw>
+<kw name="Close All Browsers" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-02-20T15:22:14.420849" elapsed="2.260169"/>
+</kw>
+<tag>Bad Case</tag>
+<status status="PASS" start="2026-02-20T15:22:04.503679" elapsed="12.178073"/>
+</test>
+<test id="s1-s1-t5" name="Required Email to submit" line="93">
+<kw name="Open Browser CU Hotel" owner="keyword">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:16.704673" level="INFO">Opening browser 'chrome' to base url 'https://panaryco.wixsite.com/myhotel?utm_source=chatgpt.com'.</msg>
+<arg>${WEB_URL}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-20T15:22:16.703999" elapsed="2.436565"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-02-20T15:22:19.141158" elapsed="0.075214"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-02-20T15:22:24.218003" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-02-20T15:22:19.216858" elapsed="5.002202"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>//*[@class='LWbAav Kv1aVt']</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-20T15:22:24.219687" elapsed="0.287177"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>//*[@class='JVi7i2 comp-lt33fcq1 wixui-form']</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-20T15:22:24.507371" elapsed="0.291571"/>
+</kw>
+<status status="PASS" start="2026-02-20T15:22:16.703008" elapsed="8.096243"/>
+</kw>
+<kw name="Input Firstname" owner="keyword">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:24.801257" level="INFO">Typing text 'April' into text field '//*[@id='input_comp-lt33fcq41']'.</msg>
+<arg>//*[@id='input_comp-lt33fcq41']</arg>
+<arg>${name}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:24.800757" elapsed="0.182465"/>
+</kw>
+<arg>${NAME}</arg>
+<status status="PASS" start="2026-02-20T15:22:24.799910" elapsed="0.183643"/>
+</kw>
+<kw name="Input Lastname" owner="keyword">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:24.985804" level="INFO">Typing text 'Fullday' into text field '//*[@id='input_comp-lt33fcs1']'.</msg>
+<arg>//*[@id='input_comp-lt33fcs1']</arg>
+<arg>${lname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:24.985022" elapsed="0.132194"/>
+</kw>
+<arg>${LNAME}</arg>
+<status status="PASS" start="2026-02-20T15:22:24.984191" elapsed="0.133282"/>
+</kw>
+<kw name="Input Telephone" owner="keyword">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:25.120131" level="INFO">Typing text '067-667-6767' into text field '//*[@id='input_comp-lt33fcsi1']'.</msg>
+<arg>//*[@id='input_comp-lt33fcsi1']</arg>
+<arg>${tel}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:25.119100" elapsed="0.132087"/>
+</kw>
+<arg>${TELPHONE}</arg>
+<status status="PASS" start="2026-02-20T15:22:25.118059" elapsed="0.133403"/>
+</kw>
+<kw name="Input Notes" owner="keyword">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:25.253785" level="INFO">Typing text 'None' into text field '//*[@id='input_comp-lt33fct3']'.</msg>
+<arg>//*[@id='input_comp-lt33fct3']</arg>
+<arg>${notes}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:25.253250" elapsed="0.109309"/>
+</kw>
+<arg>${NONE}</arg>
+<status status="PASS" start="2026-02-20T15:22:25.252274" elapsed="0.110587"/>
+</kw>
+<kw name="Input Amount People" owner="keyword">
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>//*[@id='collection_comp-lt33fcsl1']</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-20T15:22:25.364165" elapsed="0.300127"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:25.665769" level="INFO">Clicking element '//*[@id='collection_comp-lt33fcsl1']'.</msg>
+<arg>//*[@id='collection_comp-lt33fcsl1']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:25.664877" elapsed="0.102584"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//*[@id='comp-lt33fcsl1-portal-wrapper-id']</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-20T15:22:25.768025" elapsed="0.031808"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-02-20T15:22:25.801781" level="INFO">${index} = 2</msg>
+<var>${index}</var>
+<arg>int(${amount}) - 1</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-02-20T15:22:25.800274" elapsed="0.002532"/>
+</kw>
+<if>
+<branch type="IF" condition="${index} &gt; 5">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${index}</var>
+<arg>5</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2026-02-20T15:22:25.803684" elapsed="0.000217"/>
+</kw>
+<status status="NOT RUN" start="2026-02-20T15:22:25.803153" elapsed="0.000882"/>
+</branch>
+<status status="PASS" start="2026-02-20T15:22:25.803097" elapsed="0.001052"/>
+</if>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:25.805149" level="INFO">Clicking element '//*[@id='menuitem-2']'.</msg>
+<arg>//*[@id='menuitem-${index}']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:25.804318" elapsed="0.088878"/>
+</kw>
+<arg>3</arg>
+<status status="PASS" start="2026-02-20T15:22:25.363491" elapsed="0.530080"/>
+</kw>
+<kw name="Click &quot;Yes&quot; Pet" owner="keyword">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:25.896205" level="INFO">Clicking element '//*[@id="comp-ltubl4ab"]/fieldset/div/label[1]/div[1]'.</msg>
+<arg>//*[@id="comp-ltubl4ab"]/fieldset/div/label[1]/div[1]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:25.895520" elapsed="0.091469"/>
+</kw>
+<status status="PASS" start="2026-02-20T15:22:25.894391" elapsed="0.092910"/>
+</kw>
+<kw name="Click I accepted term" owner="keyword">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:25.989402" level="INFO">Clicking element '//*[@class='cCdhN7']'.</msg>
+<arg>//*[@class='cCdhN7']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:25.988785" elapsed="0.105325"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>//*[@class='uDW_Qe wixui-button PlZyDq']</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-20T15:22:26.096953" elapsed="0.298866"/>
+</kw>
+<status status="PASS" start="2026-02-20T15:22:25.987921" elapsed="0.408250"/>
+</kw>
+<kw name="Click Submit" owner="keyword">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:26.397881" level="INFO">Clicking element '//*[@class='uDW_Qe wixui-button PlZyDq']'.</msg>
+<arg>//*[@class='uDW_Qe wixui-button PlZyDq']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:26.397440" elapsed="0.115728"/>
+</kw>
+<status status="PASS" start="2026-02-20T15:22:26.396724" elapsed="0.116904"/>
+</kw>
+<kw name="Check Firstname is" owner="keyword">
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-02-20T15:22:26.516176" level="INFO">${state} = false</msg>
+<var>${state}</var>
+<arg>${state} == 'valid'</arg>
+<arg>false</arg>
+<arg>true</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-02-20T15:22:26.515399" elapsed="0.001578"/>
+</kw>
+<kw name="Check Textbox Invalid State" owner="keyword">
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:26.542551" level="INFO">${result} = false</msg>
+<var>${result}</var>
+<arg>${xpath}</arg>
+<arg>aria-invalid</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:26.518133" elapsed="0.024690"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>${status}</arg>
+<arg>The result of valid state it's not equal with your expected. (Want: ${status} Got: ${result})</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-20T15:22:26.543129" elapsed="0.000918"/>
+</kw>
+<arg>${XPATH_FNAME}</arg>
+<arg>${state}</arg>
+<status status="PASS" start="2026-02-20T15:22:26.517431" elapsed="0.026797"/>
+</kw>
+<arg>'valid'</arg>
+<status status="PASS" start="2026-02-20T15:22:26.514580" elapsed="0.029893"/>
+</kw>
+<kw name="Check Lastname is" owner="keyword">
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-02-20T15:22:26.546238" level="INFO">${state} = false</msg>
+<var>${state}</var>
+<arg>${state} == 'valid'</arg>
+<arg>false</arg>
+<arg>true</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-02-20T15:22:26.545624" elapsed="0.000812"/>
+</kw>
+<kw name="Check Textbox Invalid State" owner="keyword">
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:26.567433" level="INFO">${result} = false</msg>
+<var>${result}</var>
+<arg>${xpath}</arg>
+<arg>aria-invalid</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:26.547391" elapsed="0.020330"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>${status}</arg>
+<arg>The result of valid state it's not equal with your expected. (Want: ${status} Got: ${result})</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-20T15:22:26.568036" elapsed="0.001292"/>
+</kw>
+<arg>${XPATH_LNAME}</arg>
+<arg>${state}</arg>
+<status status="PASS" start="2026-02-20T15:22:26.546728" elapsed="0.022836"/>
+</kw>
+<arg>'valid'</arg>
+<status status="PASS" start="2026-02-20T15:22:26.545058" elapsed="0.024716"/>
+</kw>
+<kw name="Check Telephone is" owner="keyword">
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-02-20T15:22:26.572176" level="INFO">${state} = false</msg>
+<var>${state}</var>
+<arg>${state} == 'valid'</arg>
+<arg>false</arg>
+<arg>true</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-02-20T15:22:26.571395" elapsed="0.001042"/>
+</kw>
+<kw name="Check Textbox Invalid State" owner="keyword">
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:26.589382" level="INFO">${result} = false</msg>
+<var>${result}</var>
+<arg>${xpath}</arg>
+<arg>aria-invalid</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:26.573447" elapsed="0.016272"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>${status}</arg>
+<arg>The result of valid state it's not equal with your expected. (Want: ${status} Got: ${result})</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-20T15:22:26.590258" elapsed="0.001310"/>
+</kw>
+<arg>${XPATH_TEL}</arg>
+<arg>${state}</arg>
+<status status="PASS" start="2026-02-20T15:22:26.572748" elapsed="0.019328"/>
+</kw>
+<arg>'valid'</arg>
+<status status="PASS" start="2026-02-20T15:22:26.570618" elapsed="0.021693"/>
+</kw>
+<kw name="Check Email is" owner="keyword">
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-02-20T15:22:26.594238" level="INFO">${state} = true</msg>
+<var>${state}</var>
+<arg>${state} == 'valid'</arg>
+<arg>false</arg>
+<arg>true</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-02-20T15:22:26.593574" elapsed="0.000918"/>
+</kw>
+<kw name="Check Textbox Invalid State" owner="keyword">
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:26.617306" level="INFO">${result} = true</msg>
+<var>${result}</var>
+<arg>${xpath}</arg>
+<arg>aria-invalid</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:26.595673" elapsed="0.021952"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>${status}</arg>
+<arg>The result of valid state it's not equal with your expected. (Want: ${status} Got: ${result})</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-20T15:22:26.618332" elapsed="0.001267"/>
+</kw>
+<arg>${XPATH_MAIL}</arg>
+<arg>${state}</arg>
+<status status="PASS" start="2026-02-20T15:22:26.594935" elapsed="0.024957"/>
+</kw>
+<arg>'invalid'</arg>
+<status status="PASS" start="2026-02-20T15:22:26.592942" elapsed="0.027182"/>
+</kw>
+<kw name="Check Number of Adults is" owner="keyword">
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-02-20T15:22:26.622079" level="INFO">${state} = false</msg>
+<var>${state}</var>
+<arg>${state} == 'valid'</arg>
+<arg>false</arg>
+<arg>true</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-02-20T15:22:26.621295" elapsed="0.001297"/>
+</kw>
+<kw name="Check Textbox Invalid State" owner="keyword">
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:26.646217" level="INFO">${result} = false</msg>
+<var>${result}</var>
+<arg>${xpath}</arg>
+<arg>aria-invalid</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:26.623982" elapsed="0.022740"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>${status}</arg>
+<arg>The result of valid state it's not equal with your expected. (Want: ${status} Got: ${result})</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-20T15:22:26.647123" elapsed="0.000929"/>
+</kw>
+<arg>${XPATH_ADULTS_NO}</arg>
+<arg>${state}</arg>
+<status status="PASS" start="2026-02-20T15:22:26.623045" elapsed="0.025208"/>
+</kw>
+<arg>'valid'</arg>
+<status status="PASS" start="2026-02-20T15:22:26.620649" elapsed="0.027818"/>
+</kw>
+<kw name="Close All Browsers" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-02-20T15:22:26.649098" elapsed="2.262974"/>
+</kw>
+<tag>Bad Case</tag>
+<status status="PASS" start="2026-02-20T15:22:16.689354" elapsed="12.223343"/>
+</test>
+<test id="s1-s1-t6" name="Required Filled Number of Adults to submit" line="113">
+<kw name="Open Browser CU Hotel" owner="keyword">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:28.924644" level="INFO">Opening browser 'chrome' to base url 'https://panaryco.wixsite.com/myhotel?utm_source=chatgpt.com'.</msg>
+<arg>${WEB_URL}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-20T15:22:28.924067" elapsed="2.217750"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-02-20T15:22:31.142399" elapsed="0.044134"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-02-20T15:22:36.188770" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-02-20T15:22:31.186987" elapsed="5.002546"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>//*[@class='LWbAav Kv1aVt']</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-20T15:22:36.189931" elapsed="0.295538"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>//*[@class='JVi7i2 comp-lt33fcq1 wixui-form']</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-20T15:22:36.485926" elapsed="0.294816"/>
+</kw>
+<status status="PASS" start="2026-02-20T15:22:28.923402" elapsed="7.857659"/>
+</kw>
+<kw name="Input Firstname" owner="keyword">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:36.782901" level="INFO">Typing text 'April' into text field '//*[@id='input_comp-lt33fcq41']'.</msg>
+<arg>//*[@id='input_comp-lt33fcq41']</arg>
+<arg>${name}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:36.782419" elapsed="0.167239"/>
+</kw>
+<arg>${NAME}</arg>
+<status status="PASS" start="2026-02-20T15:22:36.781634" elapsed="0.168455"/>
+</kw>
+<kw name="Input Lastname" owner="keyword">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:36.952702" level="INFO">Typing text 'Fullday' into text field '//*[@id='input_comp-lt33fcs1']'.</msg>
+<arg>//*[@id='input_comp-lt33fcs1']</arg>
+<arg>${lname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:36.951934" elapsed="0.156382"/>
+</kw>
+<arg>${LNAME}</arg>
+<status status="PASS" start="2026-02-20T15:22:36.950803" elapsed="0.157884"/>
+</kw>
+<kw name="Input Email" owner="keyword">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:37.110659" level="INFO">Typing text 'april@mail.scb' into text field '//*[@id='input_comp-lt33fcsf1']'.</msg>
+<arg>//*[@id='input_comp-lt33fcsf1']</arg>
+<arg>${mail}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:37.110163" elapsed="0.157342"/>
+</kw>
+<arg>${EMAIL}</arg>
+<status status="PASS" start="2026-02-20T15:22:37.109266" elapsed="0.158935"/>
+</kw>
+<kw name="Input Telephone" owner="keyword">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:37.271498" level="INFO">Typing text '067-667-6767' into text field '//*[@id='input_comp-lt33fcsi1']'.</msg>
+<arg>//*[@id='input_comp-lt33fcsi1']</arg>
+<arg>${tel}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:37.270564" elapsed="0.161475"/>
+</kw>
+<arg>${TELPHONE}</arg>
+<status status="PASS" start="2026-02-20T15:22:37.269132" elapsed="0.163376"/>
+</kw>
+<kw name="Input Notes" owner="keyword">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:37.434862" level="INFO">Typing text 'None' into text field '//*[@id='input_comp-lt33fct3']'.</msg>
+<arg>//*[@id='input_comp-lt33fct3']</arg>
+<arg>${notes}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:37.434211" elapsed="0.131706"/>
+</kw>
+<arg>${NONE}</arg>
+<status status="PASS" start="2026-02-20T15:22:37.433197" elapsed="0.133181"/>
+</kw>
+<kw name="Click &quot;Yes&quot; Pet" owner="keyword">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:37.568525" level="INFO">Clicking element '//*[@id="comp-ltubl4ab"]/fieldset/div/label[1]/div[1]'.</msg>
+<arg>//*[@id="comp-ltubl4ab"]/fieldset/div/label[1]/div[1]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:37.567913" elapsed="0.115760"/>
+</kw>
+<status status="PASS" start="2026-02-20T15:22:37.566939" elapsed="0.117144"/>
+</kw>
+<kw name="Click I accepted term" owner="keyword">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:37.686236" level="INFO">Clicking element '//*[@class='cCdhN7']'.</msg>
+<arg>//*[@class='cCdhN7']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:37.685650" elapsed="0.102254"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>//*[@class='uDW_Qe wixui-button PlZyDq']</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-20T15:22:37.788483" elapsed="0.295100"/>
+</kw>
+<status status="PASS" start="2026-02-20T15:22:37.684704" elapsed="0.399236"/>
+</kw>
+<kw name="Click Submit" owner="keyword">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:38.086056" level="INFO">Clicking element '//*[@class='uDW_Qe wixui-button PlZyDq']'.</msg>
+<arg>//*[@class='uDW_Qe wixui-button PlZyDq']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:38.085365" elapsed="0.095061"/>
+</kw>
+<status status="PASS" start="2026-02-20T15:22:38.084525" elapsed="0.096234"/>
+</kw>
+<kw name="Check Firstname is" owner="keyword">
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-02-20T15:22:38.183320" level="INFO">${state} = false</msg>
+<var>${state}</var>
+<arg>${state} == 'valid'</arg>
+<arg>false</arg>
+<arg>true</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-02-20T15:22:38.182309" elapsed="0.001333"/>
+</kw>
+<kw name="Check Textbox Invalid State" owner="keyword">
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:38.216045" level="INFO">${result} = false</msg>
+<var>${result}</var>
+<arg>${xpath}</arg>
+<arg>aria-invalid</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:38.185120" elapsed="0.031473"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>${status}</arg>
+<arg>The result of valid state it's not equal with your expected. (Want: ${status} Got: ${result})</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-20T15:22:38.216941" elapsed="0.001296"/>
+</kw>
+<arg>${XPATH_FNAME}</arg>
+<arg>${state}</arg>
+<status status="PASS" start="2026-02-20T15:22:38.183988" elapsed="0.034444"/>
+</kw>
+<arg>'valid'</arg>
+<status status="PASS" start="2026-02-20T15:22:38.181516" elapsed="0.037057"/>
+</kw>
+<kw name="Check Lastname is" owner="keyword">
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-02-20T15:22:38.220466" level="INFO">${state} = false</msg>
+<var>${state}</var>
+<arg>${state} == 'valid'</arg>
+<arg>false</arg>
+<arg>true</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-02-20T15:22:38.219729" elapsed="0.001186"/>
+</kw>
+<kw name="Check Textbox Invalid State" owner="keyword">
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:38.242261" level="INFO">${result} = false</msg>
+<var>${result}</var>
+<arg>${xpath}</arg>
+<arg>aria-invalid</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:38.221926" elapsed="0.020760"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>${status}</arg>
+<arg>The result of valid state it's not equal with your expected. (Want: ${status} Got: ${result})</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-20T15:22:38.243042" elapsed="0.001020"/>
+</kw>
+<arg>${XPATH_LNAME}</arg>
+<arg>${state}</arg>
+<status status="PASS" start="2026-02-20T15:22:38.221200" elapsed="0.023038"/>
+</kw>
+<arg>'valid'</arg>
+<status status="PASS" start="2026-02-20T15:22:38.219104" elapsed="0.025273"/>
+</kw>
+<kw name="Check Telephone is" owner="keyword">
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-02-20T15:22:38.246649" level="INFO">${state} = false</msg>
+<var>${state}</var>
+<arg>${state} == 'valid'</arg>
+<arg>false</arg>
+<arg>true</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-02-20T15:22:38.245756" elapsed="0.001305"/>
+</kw>
+<kw name="Check Textbox Invalid State" owner="keyword">
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:38.271014" level="INFO">${result} = false</msg>
+<var>${result}</var>
+<arg>${xpath}</arg>
+<arg>aria-invalid</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:38.248236" elapsed="0.023323"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>${status}</arg>
+<arg>The result of valid state it's not equal with your expected. (Want: ${status} Got: ${result})</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-20T15:22:38.272137" elapsed="0.002842"/>
+</kw>
+<arg>${XPATH_TEL}</arg>
+<arg>${state}</arg>
+<status status="PASS" start="2026-02-20T15:22:38.247432" elapsed="0.027975"/>
+</kw>
+<arg>'valid'</arg>
+<status status="PASS" start="2026-02-20T15:22:38.244957" elapsed="0.031431"/>
+</kw>
+<kw name="Check Email is" owner="keyword">
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-02-20T15:22:38.279831" level="INFO">${state} = false</msg>
+<var>${state}</var>
+<arg>${state} == 'valid'</arg>
+<arg>false</arg>
+<arg>true</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-02-20T15:22:38.278264" elapsed="0.001939"/>
+</kw>
+<kw name="Check Textbox Invalid State" owner="keyword">
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:38.302676" level="INFO">${result} = false</msg>
+<var>${result}</var>
+<arg>${xpath}</arg>
+<arg>aria-invalid</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:38.281581" elapsed="0.021519"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>${status}</arg>
+<arg>The result of valid state it's not equal with your expected. (Want: ${status} Got: ${result})</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-20T15:22:38.303571" elapsed="0.001191"/>
+</kw>
+<arg>${XPATH_MAIL}</arg>
+<arg>${state}</arg>
+<status status="PASS" start="2026-02-20T15:22:38.280580" elapsed="0.024422"/>
+</kw>
+<arg>'valid'</arg>
+<status status="PASS" start="2026-02-20T15:22:38.277167" elapsed="0.028061"/>
+</kw>
+<kw name="Check Number of Adults is" owner="keyword">
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-02-20T15:22:38.307773" level="INFO">${state} = true</msg>
+<var>${state}</var>
+<arg>${state} == 'valid'</arg>
+<arg>false</arg>
+<arg>true</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-02-20T15:22:38.306750" elapsed="0.001314"/>
+</kw>
+<kw name="Check Textbox Invalid State" owner="keyword">
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:38.348626" level="INFO">${result} = true</msg>
+<var>${result}</var>
+<arg>${xpath}</arg>
+<arg>aria-invalid</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:38.309193" elapsed="0.039762"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>${status}</arg>
+<arg>The result of valid state it's not equal with your expected. (Want: ${status} Got: ${result})</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-20T15:22:38.349315" elapsed="0.001003"/>
+</kw>
+<arg>${XPATH_ADULTS_NO}</arg>
+<arg>${state}</arg>
+<status status="PASS" start="2026-02-20T15:22:38.308432" elapsed="0.042139"/>
+</kw>
+<arg>'invalid'</arg>
+<status status="PASS" start="2026-02-20T15:22:38.305873" elapsed="0.044904"/>
+</kw>
+<kw name="Close All Browsers" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-02-20T15:22:38.351470" elapsed="2.261522"/>
+</kw>
+<tag>Bad Case</tag>
+<status status="PASS" start="2026-02-20T15:22:28.919225" elapsed="11.694527"/>
+</test>
+<test id="s1-s1-t7" name="Required Pressed Accepted Terms to submit" line="132">
+<kw name="Open Browser CU Hotel" owner="keyword">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:40.632473" level="INFO">Opening browser 'chrome' to base url 'https://panaryco.wixsite.com/myhotel?utm_source=chatgpt.com'.</msg>
+<arg>${WEB_URL}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-02-20T15:22:40.631786" elapsed="2.212502"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-02-20T15:22:42.844751" elapsed="0.088306"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-02-20T15:22:47.934927" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-02-20T15:22:42.933492" elapsed="5.002623"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>//*[@class='LWbAav Kv1aVt']</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-20T15:22:47.936678" elapsed="0.282355"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>//*[@class='JVi7i2 comp-lt33fcq1 wixui-form']</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-20T15:22:48.219605" elapsed="0.292239"/>
+</kw>
+<status status="PASS" start="2026-02-20T15:22:40.630671" elapsed="7.881497"/>
+</kw>
+<kw name="Input Firstname" owner="keyword">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:48.514324" level="INFO">Typing text 'April' into text field '//*[@id='input_comp-lt33fcq41']'.</msg>
+<arg>//*[@id='input_comp-lt33fcq41']</arg>
+<arg>${name}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:48.513836" elapsed="0.163888"/>
+</kw>
+<arg>${NAME}</arg>
+<status status="PASS" start="2026-02-20T15:22:48.512805" elapsed="0.165289"/>
+</kw>
+<kw name="Input Lastname" owner="keyword">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:48.680357" level="INFO">Typing text 'Fullday' into text field '//*[@id='input_comp-lt33fcs1']'.</msg>
+<arg>//*[@id='input_comp-lt33fcs1']</arg>
+<arg>${lname}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:48.679674" elapsed="0.170237"/>
+</kw>
+<arg>${LNAME}</arg>
+<status status="PASS" start="2026-02-20T15:22:48.678733" elapsed="0.171694"/>
+</kw>
+<kw name="Input Email" owner="keyword">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:48.853655" level="INFO">Typing text 'april@mail.scb' into text field '//*[@id='input_comp-lt33fcsf1']'.</msg>
+<arg>//*[@id='input_comp-lt33fcsf1']</arg>
+<arg>${mail}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:48.853128" elapsed="0.151101"/>
+</kw>
+<arg>${EMAIL}</arg>
+<status status="PASS" start="2026-02-20T15:22:48.851305" elapsed="0.153305"/>
+</kw>
+<kw name="Input Telephone" owner="keyword">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:49.007578" level="INFO">Typing text '067-667-6767' into text field '//*[@id='input_comp-lt33fcsi1']'.</msg>
+<arg>//*[@id='input_comp-lt33fcsi1']</arg>
+<arg>${tel}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:49.006969" elapsed="0.133700"/>
+</kw>
+<arg>${TELPHONE}</arg>
+<status status="PASS" start="2026-02-20T15:22:49.005809" elapsed="0.135287"/>
+</kw>
+<kw name="Input Notes" owner="keyword">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:49.143851" level="INFO">Typing text 'None' into text field '//*[@id='input_comp-lt33fct3']'.</msg>
+<arg>//*[@id='input_comp-lt33fct3']</arg>
+<arg>${notes}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:49.143256" elapsed="0.131566"/>
+</kw>
+<arg>${NONE}</arg>
+<status status="PASS" start="2026-02-20T15:22:49.142293" elapsed="0.132977"/>
+</kw>
+<kw name="Input Amount People" owner="keyword">
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>//*[@id='collection_comp-lt33fcsl1']</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-02-20T15:22:49.276862" elapsed="0.308908"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:49.587072" level="INFO">Clicking element '//*[@id='collection_comp-lt33fcsl1']'.</msg>
+<arg>//*[@id='collection_comp-lt33fcsl1']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:49.586310" elapsed="0.101246"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>//*[@id='comp-lt33fcsl1-portal-wrapper-id']</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-02-20T15:22:49.688067" elapsed="0.034543"/>
+</kw>
+<kw name="Evaluate" owner="BuiltIn">
+<msg time="2026-02-20T15:22:49.724344" level="INFO">${index} = 2</msg>
+<var>${index}</var>
+<arg>int(${amount}) - 1</arg>
+<doc>Evaluates the given expression in Python and returns the result.</doc>
+<status status="PASS" start="2026-02-20T15:22:49.723226" elapsed="0.001405"/>
+</kw>
+<if>
+<branch type="IF" condition="${index} &gt; 5">
+<kw name="Set Variable" owner="BuiltIn">
+<var>${index}</var>
+<arg>5</arg>
+<doc>Returns the given values which can then be assigned to a variables.</doc>
+<status status="NOT RUN" start="2026-02-20T15:22:49.725432" elapsed="0.000247"/>
+</kw>
+<status status="NOT RUN" start="2026-02-20T15:22:49.724859" elapsed="0.000957"/>
+</branch>
+<status status="PASS" start="2026-02-20T15:22:49.724813" elapsed="0.001094"/>
+</if>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:49.726627" level="INFO">Clicking element '//*[@id='menuitem-2']'.</msg>
+<arg>//*[@id='menuitem-${index}']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:49.726030" elapsed="0.082759"/>
+</kw>
+<arg>3</arg>
+<status status="PASS" start="2026-02-20T15:22:49.276051" elapsed="0.533216"/>
+</kw>
+<kw name="Click &quot;Yes&quot; Pet" owner="keyword">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:49.812163" level="INFO">Clicking element '//*[@id="comp-ltubl4ab"]/fieldset/div/label[1]/div[1]'.</msg>
+<arg>//*[@id="comp-ltubl4ab"]/fieldset/div/label[1]/div[1]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:49.811688" elapsed="0.115444"/>
+</kw>
+<status status="PASS" start="2026-02-20T15:22:49.810924" elapsed="0.116586"/>
+</kw>
+<kw name="Click Submit" owner="keyword">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:49.929369" level="INFO">Clicking element '//*[@class='uDW_Qe wixui-button PlZyDq']'.</msg>
+<arg>//*[@class='uDW_Qe wixui-button PlZyDq']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:49.928871" elapsed="0.148046"/>
+</kw>
+<status status="PASS" start="2026-02-20T15:22:49.928173" elapsed="0.149148"/>
+</kw>
+<kw name="Check Firstname is" owner="keyword">
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-02-20T15:22:50.080969" level="INFO">${state} = false</msg>
+<var>${state}</var>
+<arg>${state} == 'valid'</arg>
+<arg>false</arg>
+<arg>true</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-02-20T15:22:50.079628" elapsed="0.002134"/>
+</kw>
+<kw name="Check Textbox Invalid State" owner="keyword">
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:50.112418" level="INFO">${result} = false</msg>
+<var>${result}</var>
+<arg>${xpath}</arg>
+<arg>aria-invalid</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:50.083436" elapsed="0.029400"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>${status}</arg>
+<arg>The result of valid state it's not equal with your expected. (Want: ${status} Got: ${result})</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-20T15:22:50.113416" elapsed="0.001274"/>
+</kw>
+<arg>${XPATH_FNAME}</arg>
+<arg>${state}</arg>
+<status status="PASS" start="2026-02-20T15:22:50.082242" elapsed="0.032635"/>
+</kw>
+<arg>'valid'</arg>
+<status status="PASS" start="2026-02-20T15:22:50.078331" elapsed="0.036718"/>
+</kw>
+<kw name="Check Lastname is" owner="keyword">
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-02-20T15:22:50.117826" level="INFO">${state} = false</msg>
+<var>${state}</var>
+<arg>${state} == 'valid'</arg>
+<arg>false</arg>
+<arg>true</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-02-20T15:22:50.116705" elapsed="0.001833"/>
+</kw>
+<kw name="Check Textbox Invalid State" owner="keyword">
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:50.140628" level="INFO">${result} = false</msg>
+<var>${result}</var>
+<arg>${xpath}</arg>
+<arg>aria-invalid</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:50.120337" elapsed="0.020691"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>${status}</arg>
+<arg>The result of valid state it's not equal with your expected. (Want: ${status} Got: ${result})</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-20T15:22:50.141591" elapsed="0.001556"/>
+</kw>
+<arg>${XPATH_LNAME}</arg>
+<arg>${state}</arg>
+<status status="PASS" start="2026-02-20T15:22:50.119106" elapsed="0.024255"/>
+</kw>
+<arg>'valid'</arg>
+<status status="PASS" start="2026-02-20T15:22:50.115705" elapsed="0.027829"/>
+</kw>
+<kw name="Check Telephone is" owner="keyword">
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-02-20T15:22:50.146091" level="INFO">${state} = false</msg>
+<var>${state}</var>
+<arg>${state} == 'valid'</arg>
+<arg>false</arg>
+<arg>true</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-02-20T15:22:50.145087" elapsed="0.001384"/>
+</kw>
+<kw name="Check Textbox Invalid State" owner="keyword">
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:50.168064" level="INFO">${result} = false</msg>
+<var>${result}</var>
+<arg>${xpath}</arg>
+<arg>aria-invalid</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:50.147815" elapsed="0.020896"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>${status}</arg>
+<arg>The result of valid state it's not equal with your expected. (Want: ${status} Got: ${result})</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-20T15:22:50.169195" elapsed="0.001452"/>
+</kw>
+<arg>${XPATH_TEL}</arg>
+<arg>${state}</arg>
+<status status="PASS" start="2026-02-20T15:22:50.146864" elapsed="0.024036"/>
+</kw>
+<arg>'valid'</arg>
+<status status="PASS" start="2026-02-20T15:22:50.144192" elapsed="0.026920"/>
+</kw>
+<kw name="Check Email is" owner="keyword">
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-02-20T15:22:50.174017" level="INFO">${state} = false</msg>
+<var>${state}</var>
+<arg>${state} == 'valid'</arg>
+<arg>false</arg>
+<arg>true</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-02-20T15:22:50.172637" elapsed="0.001843"/>
+</kw>
+<kw name="Check Textbox Invalid State" owner="keyword">
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:50.196064" level="INFO">${result} = false</msg>
+<var>${result}</var>
+<arg>${xpath}</arg>
+<arg>aria-invalid</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:50.175777" elapsed="0.020610"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>${status}</arg>
+<arg>The result of valid state it's not equal with your expected. (Want: ${status} Got: ${result})</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-20T15:22:50.196766" elapsed="0.001419"/>
+</kw>
+<arg>${XPATH_MAIL}</arg>
+<arg>${state}</arg>
+<status status="PASS" start="2026-02-20T15:22:50.174885" elapsed="0.023574"/>
+</kw>
+<arg>'valid'</arg>
+<status status="PASS" start="2026-02-20T15:22:50.171776" elapsed="0.026929"/>
+</kw>
+<kw name="Check Number of Adults is" owner="keyword">
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-02-20T15:22:50.201199" level="INFO">${state} = false</msg>
+<var>${state}</var>
+<arg>${state} == 'valid'</arg>
+<arg>false</arg>
+<arg>true</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-02-20T15:22:50.200163" elapsed="0.001382"/>
+</kw>
+<kw name="Check Textbox Invalid State" owner="keyword">
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:50.229189" level="INFO">${result} = false</msg>
+<var>${result}</var>
+<arg>${xpath}</arg>
+<arg>aria-invalid</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:50.203130" elapsed="0.026800"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>${status}</arg>
+<arg>The result of valid state it's not equal with your expected. (Want: ${status} Got: ${result})</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-20T15:22:50.230376" elapsed="0.001460"/>
+</kw>
+<arg>${XPATH_ADULTS_NO}</arg>
+<arg>${state}</arg>
+<status status="PASS" start="2026-02-20T15:22:50.202056" elapsed="0.029987"/>
+</kw>
+<arg>'valid'</arg>
+<status status="PASS" start="2026-02-20T15:22:50.199297" elapsed="0.032994"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-02-20T15:22:51.234855" level="INFO">Slept 1 second.</msg>
+<arg>1</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-02-20T15:22:50.232885" elapsed="1.002812"/>
+</kw>
+<kw name="Check Accept Terms is" owner="keyword">
+<kw name="Set Variable If" owner="BuiltIn">
+<msg time="2026-02-20T15:22:51.238496" level="INFO">${state} = true</msg>
+<var>${state}</var>
+<arg>${state} == 'valid'</arg>
+<arg>false</arg>
+<arg>true</arg>
+<doc>Sets variable based on the given condition.</doc>
+<status status="PASS" start="2026-02-20T15:22:51.237626" elapsed="0.001202"/>
+</kw>
+<kw name="Check Textbox Invalid State" owner="keyword">
+<kw name="Get Element Attribute" owner="SeleniumLibrary">
+<msg time="2026-02-20T15:22:51.262188" level="INFO">${result} = true</msg>
+<var>${result}</var>
+<arg>${xpath}</arg>
+<arg>aria-invalid</arg>
+<doc>Returns the value of ``attribute`` from the element ``locator``.</doc>
+<status status="PASS" start="2026-02-20T15:22:51.239969" elapsed="0.023467"/>
+</kw>
+<kw name="Should Be Equal" owner="BuiltIn">
+<arg>${result}</arg>
+<arg>${status}</arg>
+<arg>The result of valid state it's not equal with your expected. (Want: ${status} Got: ${result})</arg>
+<doc>Fails if the given objects are unequal.</doc>
+<status status="PASS" start="2026-02-20T15:22:51.263901" elapsed="0.001237"/>
+</kw>
+<arg>${XPATH_ACCEPT_TERMS}</arg>
+<arg>${state}</arg>
+<status status="PASS" start="2026-02-20T15:22:51.239190" elapsed="0.026195"/>
+</kw>
+<arg>'invalid'</arg>
+<status status="PASS" start="2026-02-20T15:22:51.236643" elapsed="0.028928"/>
+</kw>
+<kw name="Close All Browsers" owner="SeleniumLibrary" type="TEARDOWN">
+<doc>Closes all open browsers and resets the browser cache.</doc>
+<status status="PASS" start="2026-02-20T15:22:51.266180" elapsed="2.294575"/>
+</kw>
+<tag>Bad Case</tag>
+<status status="PASS" start="2026-02-20T15:22:40.620423" elapsed="12.941002"/>
+</test>
+<status status="PASS" start="2026-02-20T15:21:27.210069" elapsed="86.358190"/>
+</suite>
+<status status="PASS" start="2026-02-20T15:21:27.148796" elapsed="86.433038"/>
+</suite>
+<statistics>
+<total>
+<stat pass="7" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="6" fail="0" skip="0">Bad Case</stat>
+<stat pass="1" fail="0" skip="0">Happy Case</stat>
+</tag>
+<suite>
+<stat name="Robot" id="s1" pass="7" fail="0" skip="0">Robot</stat>
+<stat name="Test" id="s1-s1" pass="7" fail="0" skip="0">Robot.Test</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
